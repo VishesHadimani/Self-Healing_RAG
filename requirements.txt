@@ -1,0 +1,28 @@
+# Core AI / ML
+huggingface_hub>=0.24.0
+sentence-transformers>=3.0.0
+transformers>=4.40.0
+
+# Vector store
+chromadb>=0.5.0
+
+# Data / document fetching
+wikipedia>=1.4.0
+
+# Classical ML (query classifier)
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+joblib>=1.4.0
+
+# API layer
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+
+# Dev / testing
+pytest>=8.0.0
+httpx>=0.27.0       # for FastAPI test client
+
+# Utilities
+python-dotenv>=1.0.0

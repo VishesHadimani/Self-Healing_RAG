@@ -147,7 +147,7 @@ self-healing-rag/
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/yourusername/self-healing-rag
+git clone https://github.com/VishesHadimani/Self-Healing_RAG.git
 cd self-healing-rag
 pip install -r requirements.txt
 
